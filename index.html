@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Lucas Ribeiro — desenvolvimento de sistemas, infraestrutura Linux, servidores e automação empresarial.">
+  <meta name="author" content="Lucas Ribeiro">
+  <title>Lucas Ribeiro | Desenvolvimento & Infraestrutura</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <div class="page-progress" id="pageProgress"></div>
+
+  <header class="sidebar" id="sidebar">
+    <button class="close-menu" id="closeMenu" aria-label="Fechar menu">×</button>
+    <a class="profile" href="#inicio" aria-label="Voltar ao início">
+      <div class="avatar">LR</div>
+      <div>
+        <strong>Lucas Ribeiro</strong>
+        <span>Desenvolvimento & Infra</span>
+      </div>
+    </a>
+
+    <nav aria-label="Navegação principal">
+      <a href="#inicio" class="active">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#competencias">Competências</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <span>Disponível para projetos e oportunidades</span>
+      <small>© <span id="year"></span> Lucas Ribeiro</small>
+    </div>
+  </header>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+  <div class="menu-overlay" id="menuOverlay"></div>
+
+  <main>
+    <section id="inicio" class="hero section">
+      <div class="hero-glow glow-one"></div>
+      <div class="hero-glow glow-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="eyebrow">Olá, meu nome é Lucas Ribeiro</span>
+          <h1>Eu transformo problemas reais em <span>sistemas que funcionam.</span></h1>
+          <p class="hero-text">Atuo com desenvolvimento de sistemas empresariais, administração de servidores Linux, bancos de dados, automações e suporte de infraestrutura.</p>
+          <div class="typing-line">Especialista em <strong id="typingText">Laravel</strong><span class="cursor">|</span></div>
+          <div class="hero-actions">
+            <a class="button primary" href="#projetos">Conhecer meus projetos</a>
+            <a class="button secondary" href="#contato">Entrar em contato</a>
+          </div>
+          <div class="hero-metrics">
+            <div><strong>10+</strong><span>Soluções internas</span></div>
+            <div><strong>Full Stack</strong><span>Do servidor à interface</span></div>
+            <div><strong>Produção</strong><span>Projetos em uso real</span></div>
+          </div>
+        </div>
+
+        <div class="terminal-card reveal delay-1" aria-label="Resumo técnico">
+          <div class="terminal-top"><span></span><span></span><span></span><small>lucas@server:~</small></div>
+          <div class="terminal-body">
+            <p><span class="terminal-command">$</span> whoami</p>
+            <p class="terminal-output">Lucas Ribeiro</p>
+            <p><span class="terminal-command">$</span> cat perfil.json</p>
+            <pre>{
+  "foco": [
+    "Sistemas empresariais",
+    "Infraestrutura Linux",
+    "Automação de processos"
+  ],
+  "stack": [
+    "Laravel", "PHP", "JavaScript",
+    "MySQL", "Nginx", "Ubuntu"
+  ],
+  "status": "Construindo soluções"
+}</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section light-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Sobre mim</span>
+          <h2>Desenvolvimento e infraestrutura no mesmo perfil</h2>
+          <p>Mais do que escrever código, procuro entender o processo completo e entregar uma solução que realmente ajude a operação.</p>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-card reveal">
+            <h3>Meu perfil</h3>
+            <p>Sou profissional de tecnologia com experiência prática na criação e evolução de sistemas internos, administração de ambientes Linux e suporte corporativo. Trabalho em projetos que envolvem desde a modelagem do banco de dados até a publicação e manutenção em produção.</p>
+            <p>Minha principal experiência está ligada à digitalização de processos da MG Andaimes, com soluções para gestão de obras, torres, estoque, romaneios, produção, relatórios e controle de acesso.</p>
+          </article>
+
+          <div class="facts-grid reveal delay-1">
+            <div class="fact"><span>Localização</span><strong>Brasil</strong></div>
+            <div class="fact"><span>Área principal</span><strong>Full Stack</strong></div>
+            <div class="fact"><span>Infraestrutura</span><strong>Linux / Nginx</strong></div>
+            <div class="fact"><span>Banco de dados</span><strong>MySQL / MariaDB</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="competencias" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Competências</span>
+          <h2>Tecnologias que uso para entregar soluções completas</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-icon">&lt;/&gt;</div>
+            <h3>Desenvolvimento Web</h3>
+            <p>Aplicações responsivas, painéis administrativos, regras de negócio, relatórios e APIs.</p>
+            <div class="tags"><span>Laravel</span><span>PHP</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>Bootstrap</span></div>
+          </article>
+          <article class="skill-card reveal delay-1">
+            <div class="skill-icon">DB</div>
+            <h3>Dados & Back-end</h3>
+            <p>Modelagem, consultas, integrações, migrações e manutenção de bancos relacionais.</p>
+            <div class="tags"><span>MySQL</span><span>MariaDB</span><span>SQL</span><span>REST API</span><span>FastAPI</span></div>
+          </article>
+          <article class="skill-card reveal delay-2">
+            <div class="skill-icon">$ _</div>
+            <h3>Servidores & DevOps</h3>
+            <p>Publicação e operação de serviços web, e-mail, SSL, DNS, permissões e backups.</p>
+            <div class="tags"><span>Ubuntu Server</span><span>Nginx</span><span>PHP-FPM</span><span>SSL</span><span>DNS</span><span>Git</span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon">AI</div>
+            <h3>Automação & IA</h3>
+            <p>Ferramentas locais para OCR, processamento de documentos e automação de tarefas.</p>
+            <div class="tags"><span>Python</span><span>Tesseract</span><span>Ollama</span><span>FastAPI</span><span>OCR</span></div>
+          </article>
+          <article class="skill-card reveal delay-1">
+            <div class="skill-icon">PC</div>
+            <h3>Suporte Corporativo</h3>
+            <p>Diagnóstico de hardware, Windows, redes, impressoras, acesso remoto e usuários.</p>
+            <div class="tags"><span>Windows</span><span>Redes</span><span>Hardware</span><span>Impressoras</span><span>Backup</span></div>
+          </article>
+          <article class="skill-card reveal delay-2">
+            <div class="skill-icon">↗</div>
+            <h3>Visão de Produto</h3>
+            <p>Levantamento de necessidades, melhoria contínua e foco em facilidade de uso.</p>
+            <div class="tags"><span>UX</span><span>Processos</span><span>Dashboards</span><span>Relatórios</span><span>Permissões</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="section light-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Projetos em destaque</span>
+          <h2>Soluções construídas para uso real</h2>
+          <p>Projetos que combinam desenvolvimento, banco de dados, infraestrutura e conhecimento do processo operacional.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card featured reveal">
+            <div class="project-visual visual-siga"><span>SIGA</span><small>Gestão integrada</small></div>
+            <div class="project-content">
+              <div class="project-label">Projeto principal</div>
+              <h3>SIGA — Gestão de Obras e Andaimes</h3>
+              <p>Sistema corporativo para controle de obras, torres, materiais, perdas, equipes, medições, QR Codes, histórico e relatórios em Excel.</p>
+              <ul>
+                <li>Perfis ADMIN, GESTOR e CLIENTE</li>
+                <li>Fluxo completo de montagem e desmontagem</li>
+                <li>Relatórios, filtros e indicadores operacionais</li>
+              </ul>
+              <div class="tags"><span>Laravel</span><span>MariaDB</span><span>JavaScript</span><span>Nginx</span></div>
+              <a href="https://siga.mgandaimes.com.br" target="_blank" rel="noopener">Ver sistema online →</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual visual-rmc"><span>RMC</span><small>Romaneios</small></div>
+            <div class="project-content">
+              <div class="project-label">Logística</div>
+              <h3>Módulo de Romaneios</h3>
+              <p>Controle de saída, movimentação e acompanhamento de materiais vinculados às obras e clientes.</p>
+              <div class="tags"><span>Laravel</span><span>MySQL</span><span>CRUD</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal delay-1">
+            <div class="project-visual visual-production"><span>KPIs</span><small>Produção diária</small></div>
+            <div class="project-content">
+              <div class="project-label">Dashboard</div>
+              <h3>Mapa de Produção</h3>
+              <p>Painel mensal por obra e funcionário, com montagem, desmontagem, metas, horas e eficiência atualizadas em tempo real.</p>
+              <div class="tags"><span>Laravel</span><span>JavaScript</span><span>Dashboard</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual visual-server"><span>SERVER</span><small>Infraestrutura</small></div>
+            <div class="project-content">
+              <div class="project-label">Infraestrutura</div>
+              <h3>Servidor Corporativo Linux</h3>
+              <p>Ambiente Ubuntu com hospedagem de sistemas, bancos de dados, certificados SSL, rotinas de backup e serviços internos.</p>
+              <div class="tags"><span>Ubuntu</span><span>Nginx</span><span>PHP-FPM</span><span>MariaDB</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal delay-1">
+            <div class="project-visual visual-mail"><span>MAIL</span><small>Comunicação</small></div>
+            <div class="project-content">
+              <div class="project-label">Serviços</div>
+              <h3>E-mail Corporativo</h3>
+              <p>Implantação e manutenção de stack de e-mail com webmail, autenticação, segurança e gerenciamento de contas.</p>
+              <div class="tags"><span>Postfix</span><span>Dovecot</span><span>Roundcube</span><span>OpenDKIM</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual visual-ai"><span>OCR + AI</span><small>Processamento local</small></div>
+            <div class="project-content">
+              <div class="project-label">Inteligência Artificial</div>
+              <h3>OCR com IA Local</h3>
+              <p>API local para leitura de documentos e processamento de texto, preservando controle e privacidade dos dados.</p>
+              <div class="tags"><span>Python</span><span>FastAPI</span><span>Tesseract</span><span>Ollama</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal delay-1">
+            <div class="project-visual visual-assets"><span>ASSETS</span><small>Patrimônio</small></div>
+            <div class="project-content">
+              <div class="project-label">Gestão de TI</div>
+              <h3>Controle de Ativos</h3>
+              <p>Gestão centralizada de equipamentos e patrimônio de tecnologia, apoiando inventário e suporte.</p>
+              <div class="tags"><span>Snipe-IT</span><span>Laravel</span><span>MySQL</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiencia" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Experiência prática</span>
+          <h2>Uma atuação que conecta tecnologia e operação</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span class="timeline-marker"></span>
+            <div class="timeline-date">Atual</div>
+            <div class="timeline-content">
+              <h3>Desenvolvimento de Sistemas Empresariais</h3>
+              <h4>MG Andaimes / MG Locações</h4>
+              <p>Desenvolvimento e evolução de aplicações internas para obras, estoque, logística, produção, usuários, relatórios e apoio à tomada de decisão.</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-marker"></span>
+            <div class="timeline-date">Atual</div>
+            <div class="timeline-content">
+              <h3>Administração de Infraestrutura</h3>
+              <h4>Servidores e serviços corporativos</h4>
+              <p>Configuração e manutenção de servidores Ubuntu, Nginx, PHP-FPM, MariaDB, DNS, SSL, webmail, backups e publicação de sistemas.</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-marker"></span>
+            <div class="timeline-date">Contínuo</div>
+            <div class="timeline-content">
+              <h3>Suporte e Melhoria de Processos</h3>
+              <h4>Ambiente corporativo</h4>
+              <p>Atendimento técnico, diagnóstico de equipamentos, redes, impressoras, Windows, permissões, compartilhamentos e melhoria dos fluxos de trabalho.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section contact-section">
+      <div class="container contact-grid">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Contato</span>
+          <h2>Vamos conversar sobre tecnologia?</h2>
+          <p>Estou disponível para trocar ideias sobre sistemas, infraestrutura, automação e oportunidades profissionais.</p>
+        </div>
+        <div class="contact-card reveal delay-1">
+          <a href="mailto:lucasra749@gmail.com"><span>E-mail</span><strong>lucasra749@gmail.com</strong></a>
+          <a href="https://www.linkedin.com/in/lucas-ribeiro749" target="_blank" rel="noopener"><span>LinkedIn</span><strong>linkedin.com/in/lucas-ribeiro749</strong></a>
+          <a href="https://github.com/Lucasra30" target="_blank" rel="noopener"><span>GitHub</span><strong>github.com/Lucasra30</strong></a>
+          <a href="https://wa.me/55 31 97588-4142" target="_blank" rel="noopener"><span>WhatsApp</span><strong>55 31 97588-4142</strong></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">↑</button>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
